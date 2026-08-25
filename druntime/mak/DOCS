@@ -549,6 +549,7 @@ DOCS=\
 	$(DOCDIR)\core_internal_gc_os.html \
 	$(DOCDIR)\core_internal_gc_pooltable.html \
 	$(DOCDIR)\core_internal_gc_proxy.html \
+	$(DOCDIR)\core_internal_gc_scavenger.html \
 	$(DOCDIR)\core_internal_gc_impl_conservative_gc.html \
 	$(DOCDIR)\core_internal_gc_impl_manual_gc.html \
 	$(DOCDIR)\core_internal_gc_impl_proto_gc.html \
